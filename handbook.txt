@@ -1,0 +1,106 @@
+CORNER TECH - CUSTOMER SERVICE HANDBOOK
+(A made-up shop, for this demo only.)
+
+1. ABOUT THE SHOP
+Corner Tech is a small shop that sells computer accessories: keyboards, mice,
+monitors, webcams, headsets, docking stations, cables and laptop stands. We sell
+online and in one physical store. Our aim is to give short, honest answers and to
+fix problems the first time a customer contacts us.
+
+2. OPENING HOURS AND CONTACT
+The store is open Monday to Friday from 9:00 to 18:00, and Saturday from 10:00 to
+16:00. It is closed on Sunday and on public holidays. Phone support follows the
+store hours. Email is answered within one working day. Online chat is available
+Monday to Friday from 9:00 to 17:00.
+
+3. PLACING AN ORDER
+Orders can be placed online, by phone or in the store. An online order is
+confirmed by email within a few minutes. If no confirmation arrives within one
+hour, the customer should check the spam folder and then contact us. Customers do
+not need an account to order, but an account lets them see past orders.
+
+An order has one of these statuses:
+- processing: we have received it and are preparing it.
+- shipped: it has left our warehouse and has a tracking number.
+- delivered: the carrier has confirmed delivery.
+- cancelled: the order will not be sent and any payment is refunded.
+
+4. CHANGING OR CANCELLING AN ORDER
+An order can be changed or cancelled while its status is processing. Once it is
+shipped, it cannot be cancelled. The customer can refuse the delivery or return
+the item after it arrives. A change to the delivery address is also only possible
+while the order is processing.
+
+5. SHIPPING
+Standard shipping costs 4.95 and takes three to five working days. It is free for
+orders of 50.00 or more. Express shipping costs 12.95 and takes one to two working
+days; it is never free. Orders placed before 14:00 on a working day leave the
+warehouse the same day. Orders placed later leave on the next working day.
+Monitors are sent in their own box and may arrive separately from other items.
+We ship within the country only. Store pickup is free and the order is usually
+ready within two hours during opening hours. Uncollected orders are held for
+seven days and then cancelled.
+
+6. DELIVERY PROBLEMS
+If a parcel is late by more than three working days, we open a trace with the
+carrier. The carrier has five working days to answer. If the parcel is confirmed
+lost, we send a replacement or refund the order, whichever the customer prefers.
+If a parcel arrives damaged, the customer should send photos of the box and the
+item within 48 hours of delivery. We then send a replacement at no cost.
+
+If tracking says delivered but the customer has not received the parcel, we ask
+them to check with neighbours and around the entrance, wait one working day, and
+then contact us so we can open a claim.
+
+7. RETURNS
+Unopened items can be returned within 30 days of delivery for a full refund.
+Opened items can be returned within 14 days of delivery if they are complete,
+undamaged and in the original box. After 14 days, opened items cannot be returned
+unless they are faulty. Software licence keys and opened earbuds cannot be
+returned for hygiene and licensing reasons, unless they are faulty.
+
+To return an item, the customer asks for a return number by email or phone, writes
+it on the outside of the parcel and sends it to our warehouse. Returns can also be
+handed in at the store with the order confirmation. Return shipping is paid by the
+customer, except when the item is faulty or we sent the wrong item.
+
+8. REFUNDS
+Refunds go back to the original payment method. We issue a refund within five
+working days after we receive and check the item. The bank may need another three
+to five working days to show it. Original shipping costs are refunded only when
+the whole order is returned unopened, or when the item is faulty or wrong. We do
+not give cash refunds for card payments.
+
+9. PAYMENT
+We accept major debit and credit cards, bank transfer and gift cards. The store
+also accepts cash. A bank transfer order stays in processing until the money
+arrives; if it does not arrive within seven days, the order is cancelled. Gift
+cards are valid for two years and cannot be exchanged for cash.
+
+10. WARRANTY
+All products carry a two-year warranty against manufacturing faults. The warranty
+does not cover damage from drops, liquids, power surges or unauthorised repair. It
+does not cover normal wear such as worn key labels, mouse feet or ear cushions.
+Batteries are covered for one year. For a warranty claim, the customer sends the
+order number, a short description of the fault and, if possible, a photo or video.
+We test the item within ten working days and then repair it, replace it or refund
+it. If no fault is found, we send the item back and charge only the return postage.
+
+11. PRICE MATCHING AND DISCOUNTS
+If a customer finds the same new item at a lower price at another shop in the
+country within seven days of buying, we refund the difference. This does not apply
+to auctions, used goods, clearance sales or offers limited to members. Discount
+codes cannot be combined, and they cannot be added after an order is placed.
+Students get 5 percent off in the store with a valid student card.
+
+12. PRIVACY
+We only ask for the details needed to deliver an order and to handle a return or
+warranty claim. Staff never ask for a card number, a password or a security code
+by email or phone. Before sharing order details, staff confirm the order number
+and the email address used for the order.
+
+13. HOW TO ANSWER CUSTOMERS
+Be polite and short. State the rule that applies and what the customer can do
+next. If the handbook does not cover a question, say so and offer to pass it to a
+colleague. Do not promise refunds, replacements or delivery dates that the rules
+above do not allow.
