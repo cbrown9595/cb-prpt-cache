@@ -12,8 +12,8 @@ import anthropic
 from dotenv import load_dotenv
 
 HERE = Path(__file__).parent
-MODEL = "claude-opus-5-6"
-CACHE_READ_RATE = 0.05   # price of a cached token, compared with a normal one (Opus 5.6)
+MODEL = "claude-haiku-5-5"
+CACHE_READ_RATE = 0.1    # price of a cached token, compared with a normal one (Haiku 5.5)
 CACHE_WRITE_RATE = 1.25  # price of writing a token to the cache (5-minute cache)
 
 QUESTIONS = [
@@ -24,13 +24,10 @@ QUESTIONS = [
 
 
 def ask(client: anthropic.Anthropic, handbook: str, question: str):
-    return client.beta.messages.create(
+    return client.messages.create(
         model=MODEL,
         max_tokens=4000,
         output_config={"effort": "low"},
-        # If the model declines a request, the API retries it on another model.
-        betas=["server-side-fallback-2026-07-01"],
-        fallbacks="default",
         system=[
             {"type": "text", "text": "Answer in one or two sentences, using only this handbook."},
             # Everything up to and including this block is cached.
